@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "picks": [
+    {
+      "full_name": "kyradais/multimodel-srt-translation",
+      "url": "https://github.com/kyradais/multimodel-srt-translation",
+      "summary": "用任意兼容OpenAI模型翻译字幕",
+      "highlights": [
+        "支持任何 OpenAI 兼容接口的模型，可自由切换 GPT、Claude 代理、本地 Ollama 等，不被单一厂商锁定",
+        "分块处理字幕并可暂停、续传、换模型、换机器继续，长视频字幕翻译不必一口气跑完，容错性强",
+        "对做多语言内容分发的开发者很实用，字幕翻译是视频本地化的高频刚需场景"
+      ],
+      "target_users": "视频创作者、做多语言内容分发的开发者、需要批量处理字幕的本地化团队、想用自建/本地模型降本的工程师",
+      "quick_start": "克隆仓库后配置 OpenAI 兼容的 API Key 和 base_url，把 .srt 文件放入指定目录，运行脚本即可开始翻译；中断后重跑会从断点继续。"
+    },
+    {
+      "full_name": "Saifi-DEV-Ux/antigravity-bridged",
+      "url": "https://github.com/Saifi-DEV-Ux/antigravity-bridged",
+      "summary": "Claude规划、Antigravity写码的MCP桥",
+      "highlights": [
+        "通过 MCP 协议把 Claude Code 的规划/评审能力与 Google Antigravity 的编码能力串联，形成分工明确的双智能体工作流",
+        "展示了 MCP 作为智能体编排层的实际用法，对想搭建多模型协作流水线的开发者有参考价值",
+        "把架构设计与代码实现拆给不同模型，可发挥各自长处，也便于人工在规划阶段介入审查"
+      ],
+      "target_users": "使用 Claude Code 的开发者、探索多智能体/MCP 编排的工程师、想用不同模型分工完成复杂编码任务的技术团队",
+      "quick_start": "克隆仓库并安装依赖，按 README 配置 Claude Code 与 Antigravity 的 MCP 连接，在 Claude Code 中发起一个任务，观察规划结果被转交给 Antigravity 生成代码。"
+    }
+  ]
+}
