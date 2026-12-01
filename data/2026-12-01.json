@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "picks": [
+    {
+      "full_name": "99SheryarKarim/Citation-Engine",
+      "url": "https://github.com/99SheryarKarim/Citation-Engine",
+      "summary": "带精确引用溯源的本地文档问答工具",
+      "highlights": [
+        "每句回答都标注到源文档的具体段落，解决大模型问答'胡编乱造'的信任问题，特别适合法律、学术、企业知识库等对准确性要求高的场景",
+        "基于自有PDF/文件构建，无需上传敏感资料到第三方，隐私友好，可作为RAG落地的参考实现",
+        "Python技术栈，易于二次开发和集成到现有文档处理流程中"
+      ],
+      "target_users": "需要构建内部知识库问答的开发者、做RAG应用的技术人员、对答案可追溯性有强需求的学术/法务/咨询从业者",
+      "quick_start": "克隆仓库后安装依赖（pip install -r requirements.txt），放入几个PDF文件，运行主程序即可在本地对文档提问并查看每句答案的引用来源"
+    },
+    {
+      "full_name": "alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
+      "url": "https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
+      "summary": "SSH认证绕过漏洞的PoC利用脚本",
+      "highlights": [
+        "针对SSH登录时超长密码字符串导致的认证绕过与命令执行漏洞，提供可复现的验证脚本，便于安全团队快速确认自身环境是否受影响",
+        "可用于红队演练、漏洞验证和内部安全自查，帮助理解该类认证绕过漏洞的触发机制",
+        "Python实现，便于阅读和改造为自动化检测流程的一部分"
+      ],
+      "target_users": "安全研究员、渗透测试人员、负责SSH服务资产排查的运维与安全工程师",
+      "quick_start": "克隆仓库并安装依赖，在授权测试环境中对目标SSH服务运行脚本，观察是否触发认证绕过；务必仅在合法授权范围内使用"
+    }
+  ]
+}
