@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "picks": [
+    {
+      "full_name": "ArzureM/corporate-financial-intelligence",
+      "url": "https://github.com/ArzureM/corporate-financial-intelligence",
+      "summary": "基于SEC EDGAR数据的财务分析平台",
+      "highlights": [
+        "整合SEC EDGAR公开数据，提供财务报表分析、比率分析、同业对标、营收预测和情景建模等完整功能，覆盖超1万个股票代码的可搜索目录",
+        "全栈实现（Python后端+前端），可直接作为财务分析、量化研究或投资尽调的原型基础，省去数据采集与清洗的大量前期工作",
+        "对开发者而言是学习金融数据处理、指标计算与可视化Pipeline的优秀参考项目，可扩展为自己的分析工具"
+      ],
+      "target_users": "金融科技开发者、量化研究者、投资分析师、需要财务数据能力的数据工程师",
+      "quick_start": "克隆仓库后按README安装Python依赖，配置SEC EDGAR API访问（需User-Agent），启动后端与前端，输入股票代码即可查看财务分析与预测结果"
+    },
+    {
+      "full_name": "jeffersongoncalves/laravel-rust-autentique",
+      "url": "https://github.com/jeffersongoncalves/laravel-rust-autentique",
+      "summary": "Laravel的Rust版电子签名客户端",
+      "highlights": [
+        "为Autentique电子签名服务提供Rust实现的GraphQL客户端，覆盖文档、签署人、链接、文件夹和签名Webhook等核心能力",
+        "面向Laravel生态但用Rust编写，适合在需要高性能、类型安全的签名集成场景中替代PHP客户端，兼顾安全性与性能",
+        "填补了Rust + Laravel混合技术栈在电子签名领域的空白，对探索Rust扩展PHP应用的开发者有参考价值"
+      ],
+      "target_users": "使用Laravel且需要电子签名集成的后端开发者、Rust/PHP混合栈工程师、关注合规签署流程的团队",
+      "quick_start": "在Cargo项目中添加该crate依赖，配置Autentique API Token，调用客户端方法创建文档与签署链接，通过Webhook接收签名完成事件"
+    }
+  ]
+}
