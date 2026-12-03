@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "picks": [
+    {
+      "full_name": "eunoia-may/eunoia-bookmark-manager",
+      "url": "https://github.com/eunoia-may/eunoia-bookmark-manager",
+      "summary": "Go写的轻量TUI书签管理器",
+      "highlights": [
+        "终端UI（TUI）交互，无需浏览器即可快速检索、增删书签，适合常驻终端开发的用户",
+        "使用JSON存储，数据完全透明可读、可版本控制、可手动编辑，无数据库锁定",
+        "Go单二进制分发，部署零依赖，启动快、资源占用低"
+      ],
+      "target_users": "习惯在终端工作的开发者、运维、喜欢本地优先和轻量工具的极简主义者",
+      "quick_start": "克隆仓库后执行 `go run .` 或 `go build` 后运行二进制，按界面提示用方向键/快捷键浏览和添加书签，数据保存在本地JSON文件中"
+    },
+    {
+      "full_name": "garbageandtrash/CassetteVideoDigitalLab",
+      "url": "https://github.com/garbageandtrash/CassetteVideoDigitalLab",
+      "summary": "把视频录到盒式磁带上的实验",
+      "highlights": [
+        "探索用标准音频磁带存储数字视频信号，涉及调制、纠错、同步等底层信号处理技术，极具学习价值",
+        "Shell脚本为主的实验床，便于理解模拟介质与数字编码之间的转换原理",
+        "复古硬件+现代软件结合的趣味项目，适合做教学演示或极客DIY"
+      ],
+      "target_users": "对信号处理、嵌入式、复古计算和硬件hack感兴趣的工程师与爱好者",
+      "quick_start": "克隆仓库，阅读README了解所需硬件（磁带录音设备、音频接口），按脚本说明准备环境后运行Shell脚本进行录制/回放测试"
+    }
+  ]
+}
