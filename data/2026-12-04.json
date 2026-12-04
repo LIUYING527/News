@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "picks": [
+    {
+      "full_name": "naitiksharma1/homelab-dashboard",
+      "url": "https://github.com/naitiksharma1/homelab-dashboard",
+      "summary": "家庭服务器终端监控仪表盘",
+      "highlights": [
+        "专为 home-lab 服务器的本地小屏幕设计，纯 Python 实现，无需浏览器或额外前端依赖，资源占用极低",
+        "一屏聚合系统指标、Docker 容器开关状态和网络状况，适合挂在树莓派或旧笔记本的常亮屏幕上做实时看板",
+        "对自托管/家庭实验室玩家非常实用，可快速了解服务健康度，代码轻量便于按需二次定制"
+      ],
+      "target_users": "家庭实验室玩家、自托管爱好者、用树莓派做常亮监控屏的开发者",
+      "quick_start": "克隆仓库后安装依赖（pip install -r requirements.txt），运行主脚本（如 python dashboard.py），即可在终端看到系统/Docker/网络实时面板；按 README 调整配置项适配自己的环境"
+    },
+    {
+      "full_name": "nyxkava/TuxGMA",
+      "url": "https://github.com/nyxkava/TuxGMA",
+      "summary": "Garry's Mod 插件 GMA 打包解包工具",
+      "highlights": [
+        "提供 .gma 格式的发布、提取与下载完整流程，填补 Linux 下处理 GMod 插件的工具空白（Tux 命名即暗示跨平台倾向）",
+        "Python 实现便于脚本化与批量处理，适合服务器管理员做插件审计、内容迁移或自动化发布",
+        "对 GMod 模组开发者和社区服务器运维者直接可用，可检查插件内容、重打包分发"
+      ],
+      "target_users": "Garry's Mod 模组开发者、社区服务器管理员、需要审计/迁移 GMA 资源的玩家",
+      "quick_start": "克隆仓库并安装 Python 依赖，用命令行对某个 .gma 文件执行 extract 查看内容，或对插件目录执行 publish 生成可分发的 .gma，具体子命令参考仓库 README"
+    }
+  ]
+}
