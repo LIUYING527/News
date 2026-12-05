@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "picks": [
+    {
+      "full_name": "SourceAstra/mica",
+      "url": "https://github.com/SourceAstra/mica",
+      "summary": "本地自托管的个人AI知识智库",
+      "highlights": [
+        "本地运行、数据完全自主，前端开源可自托管，适合对隐私敏感的知识管理场景",
+        "集自动追踪技术动态、AI伴读精读、知识沉淀、一键创作输出于一体，形成完整知识闭环",
+        "TypeScript技术栈，前端开源便于二次开发和定制，契合个人开发者构建私有AI工作流的需求"
+      ],
+      "target_users": "注重数据隐私的知识工作者、技术博主、独立开发者、需要构建个人AI知识库的进阶用户",
+      "quick_start": "克隆仓库后按README安装依赖（npm/pnpm install），配置本地AI模型接口，运行开发服务器即可在浏览器访问本地智库界面"
+    },
+    {
+      "full_name": "jeanphilz/little-box",
+      "url": "https://github.com/jeanphilz/little-box",
+      "summary": "Rust+Tauri打造的开源PowerToys替代",
+      "highlights": [
+        "用Tauri+Rust实现轻量级系统增强工具箱，涵盖重音输入、键位映射、剪贴板历史、启动器、磁盘分析、内存优化等实用功能",
+        "跨Windows 11与Linux（预览），对PowerToys形成开源替代，技术栈现代且体积轻量",
+        "功能覆盖日常开发与办公高频场景，可一站式替代多个独立小工具，降低系统资源占用"
+      ],
+      "target_users": "Windows/Linux桌面用户、追求轻量工具的开发者、PowerToys用户、喜欢Rust/Tauri技术栈的工程师",
+      "quick_start": "从Releases下载对应平台安装包直接安装，或克隆仓库后用Tauri CLI（cargo tauri dev）本地运行体验"
+    }
+  ]
+}
