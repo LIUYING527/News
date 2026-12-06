@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "picks": [
+    {
+      "full_name": "krewbot-organization/LocalMuse",
+      "url": "https://github.com/krewbot-organization/LocalMuse",
+      "summary": "可自托管的本地个人AI助手",
+      "highlights": [
+        "数据完全留在自己拥有的机器上，隐私优先，适合对数据主权敏感的开发者",
+        "同时提供 Server、Mac 和 iPhone 应用，覆盖多端使用场景，架构上可参考其跨端设计",
+        "TypeScript 实现，便于前端/全栈开发者阅读源码、二次开发或集成到自己的工作流中"
+      ],
+      "target_users": "注重隐私的开发者、想自建 AI 助手的全栈工程师、对本地优先架构感兴趣的技术爱好者",
+      "quick_start": "克隆仓库后按 README 安装依赖（npm/pnpm install），启动本地 server，再用 Mac 或 iPhone 客户端连接本地地址即可体验；建议先阅读仓库的架构说明了解数据存储方式"
+    },
+    {
+      "full_name": "MinisterFoster/Hunyuan3D-2-WebUI-Windows",
+      "url": "https://github.com/MinisterFoster/Hunyuan3D-2-WebUI-Windows",
+      "summary": "腾讯混元3D的Windows便携WebUI",
+      "highlights": [
+        "把 Hunyuan3D-2 这类重量级 3D 生成模型封装成 Windows x64 便携包，省去繁琐的环境配置",
+        "带 WebUI 界面，开发者可快速验证图生3D/文生3D能力，适合做原型或集成到内容生产管线",
+        "支持本地配置与配置文件管理，便于在不同机器间迁移和复用设置"
+      ],
+      "target_users": "3D 内容创作者、游戏/建模相关开发者、想低成本试用开源 3D 生成模型的技术人员",
+      "quick_start": "从 Releases 下载 Windows x64 便携包，解压后运行启动脚本，浏览器打开本地 WebUI 地址，上传一张图片或输入提示词生成 3D 模型即可；首次运行注意显存需求"
+    }
+  ]
+}
