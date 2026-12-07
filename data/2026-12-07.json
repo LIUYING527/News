@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-07",
+  "picks": [
+    {
+      "full_name": "nils-w75/gh-launch-checklist",
+      "url": "https://github.com/nils-w75/gh-launch-checklist",
+      "summary": "GitHub仓库上线前就绪度审计工具",
+      "highlights": [
+        "提供12项开箱检查清单，覆盖README、License、CI配置、安全策略等仓库上线必备要素，帮助开发者在开源发布前系统性查漏补缺",
+        "形态丰富：同时提供 CLI、GitHub Action 和 stdio MCP 三种接入方式，既能本地手动运行，也能集成进 CI 流水线或 AI 工具链中自动审计",
+        "只读设计（read-only）不修改仓库内容，安全无副作用，可放心在任意仓库上反复执行"
+      ],
+      "target_users": "准备开源发布项目的开发者、维护开源仓库的团队、希望在 CI 中加入仓库规范检查的 DevOps 工程师",
+      "quick_start": "1) 克隆仓库：git clone https://github.com/nils-w75/gh-launch-checklist；2) 按 README 安装依赖并构建；3) 在目标仓库目录运行 CLI 审计命令，或将该 Action 加入 workflow YAML 在 PR 时自动检查，查看12项检查结果报告"
+    },
+    {
+      "full_name": "F404X/morse",
+      "url": "https://github.com/F404X/morse",
+      "summary": "浏览器端摩尔斯电码学习游戏",
+      "highlights": [
+        "用游戏化交互（点按出点、长按出划）替代枯燥背诵，配合实时地图反馈，降低摩尔斯电码入门门槛",
+        "纯浏览器 HTML 实现，无需安装依赖，打开即玩，适合作为教学演示或前端交互案例参考",
+        "项目轻量、代码结构简单，是学习 DOM 事件处理、定时器与状态管理的良好练手素材"
+      ],
+      "target_users": "对摩尔斯电码/业余无线电感兴趣的爱好者、寻找趣味教学工具的老师、想参考轻量前端游戏实现的学习者",
+      "quick_start": "1) 访问仓库 https://github.com/F404X/morse；2) 克隆或直接下载 HTML 文件；3) 用浏览器打开页面，按提示点按（点）和长按（划）输入电码，跟随实时地图完成练习"
+    }
+  ]
+}
