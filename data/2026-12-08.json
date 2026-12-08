@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-08",
+  "picks": [
+    {
+      "full_name": "boudehbarami8-collab/Smart-University-Attendance-RFID",
+      "url": "https://github.com/boudehbarami8-collab/Smart-University-Attendance-RFID",
+      "summary": "基于RFID的大学自动考勤系统",
+      "highlights": [
+        "硬件+软件完整方案：Arduino Uno + MFRC522 RFID读卡器 + Google Sheets云端记录，形成从刷卡到数据入库的闭环，可直接复刻用于课堂考勤场景。",
+        "解决真实痛点：替代人工点名，降低教师工作量并减少代签问题，具备明确的落地价值。",
+        "技术栈轻量友好：Arduino C++ 与 Google Apps Script/Sheets 组合，学习门槛低，适合作为物联网入门或课程设计项目。"
+      ],
+      "target_users": "高校教师/教务管理者、物联网与嵌入式初学者、需要做课程设计或毕业设计的学生、想搭建小型RFID考勤方案的中小机构开发者",
+      "quick_start": "克隆仓库后阅读README中的硬件接线图，用Arduino IDE烧录.ino固件，按说明配置Google Sheets的Apps Script Web App URL，刷卡即可在表格中看到打卡记录。"
+    },
+    {
+      "full_name": "renatogroffe/dotnet11-consoleapp-serialization-pascalcase",
+      "url": "https://github.com/renatogroffe/dotnet11-consoleapp-serialization-pascalcase",
+      "summary": "演示.NET 11中PascalCase JSON序列化",
+      "highlights": [
+        "紧跟最新技术：示例基于.NET 11，演示JsonSerializer与JsonNamingPolicy配置Pascal Case及其他命名策略，帮助开发者提前熟悉新版本序列化行为。",
+        "实用性强：JSON命名策略是API开发中的高频需求（如对接要求PascalCase的第三方系统），代码可直接借鉴到实际项目。",
+        "作者为知名.NET技术博主（Renato Groffe），示例简洁、结构清晰，适合作为快速参考模板。"
+      ],
+      "target_users": ".NET/C# 后端开发者、需要处理JSON序列化命名规范的API开发者、想了解.NET 11新特性的技术学习者",
+      "quick_start": "克隆仓库，用Visual Studio 2022或dotnet CLI（.NET 11 SDK预览版）打开并运行控制台项目，观察不同JsonNamingPolicy下的序列化输出，按需修改模型和策略配置。"
+    }
+  ]
+}
