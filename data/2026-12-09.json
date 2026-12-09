@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "picks": [
+    {
+      "full_name": "fundokukiri/ibus-mangrs",
+      "url": "https://github.com/fundokukiri/ibus-mangrs",
+      "summary": "Rust 编写的越南语输入法引擎",
+      "highlights": [
+        "基于 bamboo-core 实现，用 Rust 重写输入法核心，兼具性能与内存安全，适合作为学习 Rust 系统编程的实战参考",
+        "对 IBUS / GNOME / Wayland 有良好适配，Wayland 下输入法支持一直是 Linux 桌面痛点，该项目提供了可用的越南语方案",
+        "输入法引擎是容易被忽视但实用价值高的细分领域，代码量适中，便于开发者二次开发或移植到其他语言"
+      ],
+      "target_users": "Linux 桌面用户（尤其是越南语使用者）、Rust 学习者、输入法/IME 开发者、Wayland 生态贡献者",
+      "quick_start": "克隆仓库后安装 Rust 工具链，执行 cargo build --release 编译，将生成的二进制按 README 配置到 IBUS 输入法框架中，在 GNOME/Wayland 下切换到越南语输入即可测试"
+    },
+    {
+      "full_name": "niemasd/samstats",
+      "url": "https://github.com/niemasd/samstats",
+      "summary": "从 stdin 计算 SAM 文件统计信息",
+      "highlights": [
+        "用 C++ 实现，支持通过标准输入流式处理 SAM 文件，无需先落盘，适合融入生物信息学 pipeline（如 samtools 管道）",
+        "专注单一职责：快速计算 SAM 比对文件的基础统计量，工具小而精，易于编译和集成",
+        "生物信息学领域对高效、可组合的 CLI 工具有持续需求，此类工具在基因组数据分析流程中实用性强"
+      ],
+      "target_users": "生物信息学/基因组学研究者、生信 pipeline 开发者、需要处理 SAM/BAM 比对文件的科研人员",
+      "quick_start": "克隆仓库并用 g++ 或 make 编译，然后执行类似 samtools view input.bam | ./samstats 的命令，即可从标准输入读取 SAM 数据并输出统计结果"
+    }
+  ]
+}
