@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-10",
+  "picks": [
+    {
+      "full_name": "BigDully/ClipForge",
+      "url": "https://github.com/BigDully/ClipForge",
+      "summary": "本地AI视频切片工具",
+      "highlights": [
+        "完全本地运行，无需上传视频到云端，隐私友好且无API费用，适合处理敏感或大体积素材",
+        "自动将长视频转为短视频：智能切片、重新构图（reframing）与字幕生成一站式完成，可直接对接短视频平台工作流",
+        "Python技术栈，便于开发者二次开发和集成到自有剪辑/内容生产流水线"
+      ],
+      "target_users": "内容创作者、短视频运营、需要批量处理视频的开发者、注重隐私的剪辑工作者",
+      "quick_start": "克隆仓库后按README安装Python依赖（如ffmpeg及相关模型），准备一个本地视频文件，运行CLI或脚本指定输入视频与输出目录，即可生成带字幕的竖屏切片"
+    },
+    {
+      "full_name": "dbc-hbin/muse-discord-gateway-core",
+      "url": "https://github.com/dbc-hbin/muse-discord-gateway-core",
+      "summary": "Go语言Discord网关桥接核心",
+      "highlights": [
+        "实现Discord与外部助手之间的持久化claim/lease队列桥接，解决消息可靠投递与并发消费问题，架构设计有参考价值",
+        "Go语言编写，性能与并发处理能力强，适合作为构建Discord机器人和AI助手集成层的底层组件",
+        "durable queue + lease机制对分布式任务分发场景有通用借鉴意义，可迁移到其他消息网关项目"
+      ],
+      "target_users": "Discord机器人开发者、构建AI助手集成层的后端工程师、对消息队列与租约机制感兴趣的系统开发者",
+      "quick_start": "克隆仓库并安装Go环境，配置Discord bot token与外部助手端点等环境变量，运行go build后启动服务，观察gateway与队列桥接的日志验证消息流转"
+    }
+  ]
+}
