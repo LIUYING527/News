@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "picks": [
+    {
+      "full_name": "manalejandro/cleancut",
+      "url": "https://github.com/manalejandro/cleancut",
+      "summary": "纯C编写的下载文件夹重复文件清理工具",
+      "highlights": [
+        "零依赖的纯C实现，单二进制即可运行，无需安装运行时环境，适合嵌入脚本或CI流程",
+        "内置dry-run预览与回收站（trash）支持，删除前可先确认，避免误删风险",
+        "专注解决下载文件夹中重复、截断、不完整文件的常见痛点，逻辑简单透明、易审计"
+      ],
+      "target_users": "需要定期清理下载目录的开发者、运维人员、注重隐私与轻量工具的命令行用户",
+      "quick_start": "克隆仓库后执行 make 编译，运行 ./cleancut --dry-run ~/Downloads 预览将被清理的文件，确认无误后去掉 --dry-run 实际执行"
+    },
+    {
+      "full_name": "himanshu5trpth/too-many-agents",
+      "url": "https://github.com/himanshu5trpth/too-many-agents",
+      "summary": "厂商中立的AI智能体编排控制平面",
+      "highlights": [
+        "提供厂商中立的终端控制平面，可统一编排来自不同框架/供应商的异构AI agent，降低多agent系统的集成成本",
+        "引入分布式神经符号世界模型（neurosymbolic world model）思路，兼顾神经网络的感知能力与符号推理的可解释性",
+        "面向多agent协作场景的控制层抽象，对构建复杂agent工作流的开发者有架构参考价值"
+      ],
+      "target_users": "AI应用开发者、agent框架研究者、需要整合多供应商LLM/agent的工程团队",
+      "quick_start": "克隆仓库后按README安装Python依赖（pip install -r requirements.txt），运行示例脚本启动终端控制平面并接入一个示例agent进行试跑"
+    }
+  ]
+}
