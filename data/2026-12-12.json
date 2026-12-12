@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "picks": [
+    {
+      "full_name": "growthbydeven/mega-muse",
+      "url": "https://github.com/growthbydeven/mega-muse",
+      "summary": "Mac上并排管理多个Muse账户的原生工具",
+      "highlights": [
+        "解决多账户切换的实际痛点：Muse用户常需在个人、工作等多个账户间反复切换，该工具用原生Swift实现单窗口并排视图，省去重复登录和窗口切换的麻烦",
+        "原生macOS体验：基于Swift开发，能深度集成系统特性（如菜单栏、快捷键、原生UI），相比网页套壳方案性能和体验更优，对Mac开发者有参考价值",
+        "轻量专注：功能边界清晰，代码量小易读，适合作为学习SwiftUI/AppKit多窗口管理和账户隔离实践的样本"
+      ],
+      "target_users": "Mac平台Muse重度用户、需管理多账户的创意工作者、想学习原生macOS多账户UI实现的Swift开发者",
+      "quick_start": "1) 从仓库Releases下载最新.dmg或克隆源码用Xcode打开；2) 首次运行授权访问Muse账户；3) 在单窗口内添加多个账户标签并排查看，即可在5分钟内完成多账户同屏管理"
+    },
+    {
+      "full_name": "himanshu5trpth/parallel-universe",
+      "url": "https://github.com/himanshu5trpth/parallel-universe",
+      "summary": "神经符号数字孪生沙箱，安全试跑变更",
+      "highlights": [
+        "变更安全前置：在数字孪生沙箱中预演系统变更，让开发者在真实环境受损前发现连锁影响，直接对应生产环境变更的高风险场景",
+        "神经符号结合：将神经网络的模式识别与符号推理结合，用于依赖影响分析和因果推演，比纯规则或纯ML方案更可解释、更适合运维决策",
+        "可审计的试验记录：沙箱试验过程可追溯，便于团队评审变更方案，契合SRE/平台工程对变更管控的合规需求"
+      ],
+      "target_users": "SRE/平台工程师、负责生产变更审批的技术负责人、研究神经符号AI在运维场景落地的开发者",
+      "quick_start": "1) 克隆仓库并pip install依赖；2) 按README示例导入一个服务拓扑或依赖图配置；3) 运行示例变更试验脚本，观察沙箱输出的影响报告，5分钟内即可看到一次安全试跑结果"
+    }
+  ]
+}
