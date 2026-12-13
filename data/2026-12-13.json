@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "picks": [
+    {
+      "full_name": "KristianMeier/shorts-autopilot",
+      "url": "https://github.com/KristianMeier/shorts-autopilot",
+      "summary": "全自动运营YouTube Shorts频道的Claude Code插件",
+      "highlights": [
+        "端到端自动化流水线：从研究GitHub趋势仓库和AI新闻开始，自动撰写5个经过事实核查的脚本，再通过GitHub Issue请求人工审批，最后生成并排期视频，把内容生产全流程串起来",
+        "巧妙利用GitHub Issue作为人机协作审批环节，既保证了自动化效率，又保留了人工把关的环节，避免AI内容失控，是一个值得借鉴的Agent工作流设计范式",
+        "展示了Claude Code插件在真实内容生产场景中的落地能力，可作为开发者构建类似自动化Agent流水线的参考案例"
+      ],
+      "target_users": "对AI Agent工作流、内容自动化、Claude Code插件开发感兴趣的开发者和技术内容创作者",
+      "quick_start": "克隆仓库后按README配置Claude Code环境与所需API密钥，运行插件触发一次完整的选题-脚本-审批-视频生成流程，在GitHub Issue中查看并审批生成的脚本"
+    },
+    {
+      "full_name": "edizdar/TopluVideoKesici",
+      "url": "https://github.com/edizdar/TopluVideoKesici",
+      "summary": "带实时预览的无损批量视频剪切工具",
+      "highlights": [
+        "基于FFmpeg实现无损剪切，避免重新编码带来的画质损失和处理耗时，适合对视频质量敏感的场景",
+        "集成Avidemux并自带FFmpeg，开箱即用无需额外配置依赖，降低了普通用户的使用门槛",
+        "支持单个与批量视频剪切并带实时预览，兼顾精确性与批处理效率，适合需要处理大量视频素材的日常场景"
+      ],
+      "target_users": "需要批量剪辑视频素材的内容创作者、视频编辑人员，以及希望用脚本化方式处理视频的开发者",
+      "quick_start": "从仓库下载发布包，解压后直接运行可执行文件，导入视频文件，在预览窗口标记剪切区间，选择输出目录后执行批量剪切"
+    }
+  ]
+}
