@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "picks": [
+    {
+      "full_name": "Sn0wo2/fcp",
+      "url": "https://github.com/Sn0wo2/fcp",
+      "summary": "Rust 编写的文件复制工具",
+      "highlights": [
+        "用 Rust 实现，预计具备高性能与内存安全的优势，适合处理大文件或批量复制场景",
+        "作为命令行工具类项目，代码结构通常清晰，适合作为学习 Rust 系统编程的参考样例",
+        "文件操作是开发者日常高频需求，一个轻量可靠的复制工具具备实际替代系统命令的潜力"
+      ],
+      "target_users": "Rust 学习者、需要高频文件操作的后端/运维开发者、喜欢用轻量 CLI 工具替代系统命令的极客",
+      "quick_start": "克隆仓库后执行 cargo build --release，运行 target/release/fcp <源路径> <目标路径> 即可体验；也可 cargo install --path . 全局安装"
+    },
+    {
+      "full_name": "WireLess-00/Pokedex",
+      "url": "https://github.com/WireLess-00/Pokedex",
+      "summary": "Swift 编写的宝可梦图鉴应用",
+      "highlights": [
+        "Swift 原生项目，是学习 iOS/macOS 应用开发、网络请求与列表渲染的完整小型实战案例",
+        "宝可梦图鉴题材数据模型清晰，适合作为练习 API 调用、JSON 解析与 UI 展示的入门项目",
+        "相比今日榜单中大量重复的 Unknown 语言仓库，此类有明确语言与可运行产物的项目更具参考价值"
+      ],
+      "target_users": "iOS/macOS 开发初学者、Swift 爱好者、想找小型完整项目练手的移动端开发者",
+      "quick_start": "用 Xcode 打开项目工程文件，选择模拟器后直接 Run；若为 Swift Package 则执行 swift run 即可启动"
+    }
+  ]
+}
