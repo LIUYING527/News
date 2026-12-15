@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "picks": [
+    {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "summary": "macOS 语音+屏幕 AI 代理",
+      "highlights": [
+        "支持任意模型后端，不绑定特定供应商，可自由切换本地或云端 LLM",
+        "语音加屏幕双模态输入，能理解当前界面上下文并执行点击操作，适合桌面自动化场景",
+        "定位为 OpenAI Skydive 的开源替代，macOS 原生体验，适合想自建可控 AI 助手的开发者"
+      ],
+      "target_users": "macOS 开发者、AI 代理/自动化工具爱好者、希望私有化部署语音助手的团队",
+      "quick_start": "克隆仓库后按 README 安装 Python 依赖，配置模型 API Key（或本地模型地址），运行启动脚本并授予屏幕录制与麦克风权限，即可用语音指令驱动桌面操作"
+    },
+    {
+      "full_name": "C71i/zotero-literature-bridge",
+      "url": "https://github.com/C71i/zotero-literature-bridge",
+      "summary": "Zotero 论文解析翻译插件",
+      "highlights": [
+        "集成 MinerU 做 PDF 结构化解析，解决学术论文公式、图表提取难题",
+        "结合 DeepSeek 实现知识提取与全文翻译，自动归档为 Markdown 附件，构建可检索的个人知识库",
+        "面向科研工作流，直接嵌入 Zotero，减少在多个工具间来回切换的成本"
+      ],
+      "target_users": "科研人员、研究生、需要大量阅读外文文献并做笔记整理的开发者",
+      "quick_start": "在 Zotero 中安装该插件（按 README 指引加载 TypeScript 构建产物），配置 MinerU 服务地址与 DeepSeek API Key，选中一篇论文触发解析翻译，即可在附件栏看到生成的 Markdown 文件"
+    }
+  ]
+}
