@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "picks": [
+    {
+      "full_name": "LngDry/OrynMarkdown",
+      "url": "https://github.com/LngDry/OrynMarkdown",
+      "summary": "SwiftUI 流式 Markdown/LaTeX 渲染器",
+      "highlights": [
+        "专为 LLM 聊天场景设计，支持流式（streaming）增量渲染 Markdown 与 LaTeX 数学公式，解决 AI 对话中内容逐字输出时的渲染闪烁与排版抖动问题",
+        "原生 SwiftUI 实现，可直接嵌入 iOS/macOS 应用，适合构建本地或自托管的 AI 聊天客户端，避免 WebView 带来的性能与样式割裂",
+        "填补了 Swift 生态中「流式 Markdown + 公式渲染」这一细分空白，对做 AI 应用的原生开发者有直接复用价值"
+      ],
+      "target_users": "iOS/macOS 原生开发者、SwiftUI 工程师、正在开发 AI 聊天客户端或本地 LLM 应用的团队",
+      "quick_start": "在 Xcode 中通过 Swift Package Manager 添加该仓库为依赖，然后在 SwiftUI 视图中引入渲染组件，传入一个逐块更新的 Markdown 字符串（可先用示例文本模拟流式输出），即可在预览中看到 Markdown 与 LaTeX 的实时渲染效果。"
+    },
+    {
+      "full_name": "liu06181993/xiaoliufacaisjk",
+      "url": "https://github.com/liu06181993/xiaoliufacaisjk",
+      "summary": "本地优先的 A 股投研 Android 应用",
+      "highlights": [
+        "采用「本地优先」架构：Python/SQLite 数据管线负责抓取与整理概念板块、行情估值、研报资料，Android 端离线可用，数据自主可控，不依赖第三方付费 API",
+        "功能覆盖个人投研核心链路：每日机会推荐、银行股息分析等，把数据采集、存储、分析、展示打通成一个可自托管的完整方案",
+        "对量化/投研爱好者是很好的学习样板：可参考其 SQLite schema 设计、数据管线调度与移动端展示的结合方式，并易于二次扩展自己的策略"
+      ],
+      "target_users": "A 股个人投资者与投研爱好者、想自建本地数据管线的 Python 开发者、对金融数据工程感兴趣的移动端开发者",
+      "quick_start": "克隆仓库后先按 README 运行 Python/SQLite 数据管线脚本生成本地数据库（可先用内置示例数据跑通），再用 Android Studio 打开移动端工程编译安装到设备或模拟器，即可浏览板块、行情与每日推荐页面。"
+    }
+  ]
+}
