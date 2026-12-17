@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-17",
+  "picks": [
+    {
+      "full_name": "kimminbeom-net/FabricOps",
+      "url": "https://github.com/kimminbeom-net/FabricOps",
+      "summary": "多厂商网络监控与安全变更管理平台",
+      "highlights": [
+        "基于 FastAPI 构建，统一管理多厂商网络设备，解决异构网络运维痛点",
+        "内置故障注入实验室（fault-injection lab），可在安全环境中验证变更方案，降低生产事故风险",
+        "覆盖监控与变更管理闭环，适合网络自动化与 SRE 场景的工程化实践"
+      ],
+      "target_users": "网络工程师、SRE、运维开发人员、需要管理多厂商网络设备的基础设施团队",
+      "quick_start": "git clone 仓库后安装 Python 依赖（pip install -r requirements.txt），运行 uvicorn 启动 FastAPI 服务，打开本地文档页体验接口，并进入 fault-injection lab 模拟一次网络变更"
+    },
+    {
+      "full_name": "Musery/Cowork",
+      "url": "https://github.com/Musery/Cowork",
+      "summary": "把 IM 机器人接入 Codex 编排 AI 员工",
+      "highlights": [
+        "将飞书等 IM 机器人接入 Codex，形成可雇佣、可编排、可管理的 AI 数字员工团队",
+        "架构可扩展，钉钉/企业微信等渠道可按同一模式接入，适配企业现有沟通工具",
+        "把 AI 能力嵌入日常 IM 工作流，降低团队使用 AI 自动化的门槛"
+      ],
+      "target_users": "企业开发者、AI 应用工程师、希望在工作群中落地 AI 自动化的团队与技术负责人",
+      "quick_start": "克隆仓库并按 README 配置飞书机器人凭证与 Codex API Key，安装 Node 依赖后启动服务，在飞书群中 @机器人 下达任务即可体验编排流程"
+    }
+  ]
+}
