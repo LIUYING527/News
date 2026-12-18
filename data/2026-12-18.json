@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-18",
+  "picks": [
+    {
+      "full_name": "torusmelodyimprove/github-wiki-generator",
+      "url": "https://github.com/torusmelodyimprove/github-wiki-generator",
+      "summary": "自动生成GitHub Wiki文档工具",
+      "highlights": [
+        "解析仓库代码、注释、提交记录和Markdown，自动构建结构化且互相链接的Wiki页面，大幅减少文档维护的手工工作量",
+        "面向开源维护者与工程团队，能让项目指南、架构说明和API参考随代码同步更新，降低文档过时风险",
+        "用Rust实现，适合在CI或本地作为自动化文档流水线的一环，长期维护成本较低"
+      ],
+      "target_users": "开源项目维护者、需要维护内部技术文档的工程团队、希望自动化文档流程的DevOps/平台工程师",
+      "quick_start": "克隆仓库后按README安装Rust工具链并构建，在目标仓库根目录运行生成命令，指定代码/注释/提交/Markdown作为输入，即可输出结构化Wiki页面并预览链接效果，再按需接入CI定时更新。"
+    },
+    {
+      "full_name": "alvarobatelli/youtube-teach-my-agent",
+      "url": "https://github.com/alvarobatelli/youtube-teach-my-agent",
+      "summary": "用YouTube视频教AI代理知识",
+      "highlights": [
+        "把YouTube视频内容转化为AI代理可用的技能/规则，并支持持续更新，形成可复用的知识沉淀流程",
+        "每条规则都追溯到具体视频和分钟时间点，来源可审计，便于验证与纠错，解决AI知识来源不透明的问题",
+        "Python实现，适合快速接入现有Agent工作流，用于领域知识补充和技能自动构建"
+      ],
+      "target_users": "构建AI Agent的开发者、需要为代理注入领域知识的团队、做RAG/知识管理流程的工程师",
+      "quick_start": "克隆仓库并安装Python依赖，按README配置目标YouTube视频链接与代理技能输出路径，运行脚本生成带时间戳溯源的技能文件，再将其加载到你的Agent中验证问答效果。"
+    }
+  ]
+}
