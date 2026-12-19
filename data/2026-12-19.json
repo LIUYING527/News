@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-19",
+  "picks": [
+    {
+      "full_name": "qianzuibugui/dsh-freecad-plugin",
+      "url": "https://github.com/qianzuibugui/dsh-freecad-plugin",
+      "summary": "让AI直接驱动本机FreeCAD建模",
+      "highlights": [
+        "提供20个工具，覆盖GUI线程Python执行、视口截图、几何体检、GLB/STEP/STL/3MF导出、后台任务、对象增删改查、快照回滚、CalculiX FEM与零件库",
+        "通过DeepSeek Harness插件机制把大模型能力接入本地CAD工作流，实现自然语言驱动的参数化建模与自动化操作",
+        "支持快照回滚与后台任务，适合把AI生成的建模步骤纳入可复现、可撤销的工程流程"
+      ],
+      "target_users": "使用FreeCAD做机械/结构设计的工程师、探索AI辅助CAD的开发者、需要自动化建模与批量导出的创客",
+      "quick_start": "1) 安装FreeCAD并启动FreeCADMCP插件；2) 克隆仓库并按README安装dsh-freecad-plugin到DeepSeek Harness；3) 在Harness中加载插件，用自然语言指令如“创建一个20mm立方体并导出STL”验证连通性"
+    },
+    {
+      "full_name": "sinqanz/sheaf",
+      "url": "https://github.com/sinqanz/sheaf",
+      "summary": "本地化PDF合并拆分签名转换工具",
+      "highlights": [
+        "完全本地运行，不上传文件、不需要账号，适合处理合同、发票等敏感文档",
+        "支持合并、拆分、整理、签名与格式转换，跨Windows/macOS/Linux三平台",
+        "JavaScript实现，便于开发者二次开发或集成到自有文档处理流程"
+      ],
+      "target_users": "注重隐私的个人用户、需要批量处理PDF的办公人员、想自建文档处理工具的开发者",
+      "quick_start": "1) 克隆仓库；2) 按README安装依赖（Node.js环境）并启动；3) 在本地界面拖入PDF，尝试合并两个文件并导出签名后的结果"
+    }
+  ]
+}
