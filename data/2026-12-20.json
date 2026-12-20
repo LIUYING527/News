@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-20",
+  "picks": [
+    {
+      "full_name": "BAZ-S/pdf2md-studio",
+      "url": "https://github.com/BAZ-S/pdf2md-studio",
+      "summary": "带GUI的PDF转Markdown工具",
+      "highlights": [
+        "支持表格、代码对齐和Mermaid图表转换，比多数PDF转MD工具更完整地保留结构化内容，适合技术文档迁移",
+        "提供跨平台暗色模式GUI，无需命令行即可批量处理PDF，降低了非技术用户的使用门槛",
+        "对开发者日常工作有直接帮助：将论文、技术规范、API文档转成Markdown后可纳入Git管理或喂给LLM做知识库"
+      ],
+      "target_users": "需要将PDF技术文档、论文、规范转为可编辑Markdown的开发者、技术写作者、知识库维护者",
+      "quick_start": "克隆仓库后按README安装Python依赖（pip install -r requirements.txt），运行主程序启动GUI，拖入PDF文件选择输出目录即可转换；也可参考仓库示例PDF先验证表格和Mermaid输出效果"
+    },
+    {
+      "full_name": "FilledDown/Swatch",
+      "url": "https://github.com/FilledDown/Swatch",
+      "summary": "OKLab加权k-means取色器",
+      "highlights": [
+        "在OKLab色彩空间做加权k-means聚类，比RGB空间取色更符合人眼感知，提取的调色板更准确自然",
+        "聚类计算放在Web Worker中执行，避免阻塞主线程，前端交互保持流畅，是浏览器端重计算的良好实践范例",
+        "支持鼠标指向像素查看所属聚类，交互式探索配色方案，适合前端设计系统、主题生成、图片分析等场景"
+      ],
+      "target_users": "前端开发者、UI/设计系统工程师、需要从图片提取品牌色或生成配色方案的设计师",
+      "quick_start": "克隆仓库后用任意静态服务器打开（如npx serve），上传一张图片，等待Web Worker完成聚类后即可查看色板并移动鼠标悬停像素查看聚类归属"
+    }
+  ]
+}
