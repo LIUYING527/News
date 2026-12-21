@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-21",
+  "picks": [
+    {
+      "full_name": "cgisky1980/CUA-RSI",
+      "url": "https://github.com/cgisky1980/CUA-RSI",
+      "summary": "桌面任务录制回放的AI代理框架",
+      "highlights": [
+        "将桌面操作录制为版本化、可自测的窗口脚本，一次远程教学后可本地免费回放，大幅降低重复性桌面任务的执行成本",
+        "结合MCP server + CLI + RWKV-0.1B本地决策头，兼容Claude Computer Use、OpenAI CUA、Gemini、UI-TARS等主流计算机使用代理",
+        "提出Computer Use Agent + Recursive Self-Improvement思路，脚本可自我测试迭代，对研究AI Agent落地执行层有参考价值"
+      ],
+      "target_users": "AI Agent开发者、RPA/自动化工程师、研究计算机使用代理（CUA）的研究者",
+      "quick_start": "克隆仓库后按README启动MCP server或CLI，录制一次桌面任务生成窗口脚本，再本地回放验证；可接入已有的Claude/OpenAI CUA做对比测试"
+    },
+    {
+      "full_name": "Boussenme/deciplain",
+      "url": "https://github.com/Boussenme/deciplain",
+      "summary": "可自选AI提供商的桌面开发助手",
+      "highlights": [
+        "开源桌面应用，内置Guide和Architect两个角色，围绕软件项目协作，且允许用户自由选择AI提供商和编码代理，避免厂商锁定",
+        "把'规划者+架构师'的工作流产品化，适合在编码前做需求梳理与架构设计，对日常开发流程有直接帮助",
+        "支持接入多种coding agent，可作为本地AI开发工作台的轻量替代方案"
+      ],
+      "target_users": "希望自托管AI开发工具、注重数据隐私或想混用多家模型的开发者与小型团队",
+      "quick_start": "从仓库下载桌面应用或按README本地构建，配置自己的AI提供商API Key，创建项目后分别用Guide梳理需求、Architect生成架构方案"
+    }
+  ]
+}
