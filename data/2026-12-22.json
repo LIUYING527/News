@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-22",
+  "picks": [
+    {
+      "full_name": "TheNofis/TNEngine",
+      "url": "https://github.com/TheNofis/TNEngine",
+      "summary": "Rust 编写的游戏引擎",
+      "highlights": [
+        "采用 Rust 语言，具备内存安全与高性能特性，适合构建实时渲染与游戏逻辑",
+        "作为引擎类项目，具备二次开发与学习图形/游戏架构的潜力",
+        "Rust 生态在游戏开发领域持续升温，早期项目值得跟踪其演进"
+      ],
+      "target_users": "Rust 开发者、游戏引擎爱好者、想学习图形渲染与游戏架构的工程师",
+      "quick_start": "git clone 仓库后查看 README 中的构建说明，通常执行 cargo build 或 cargo run 运行示例；若暂无文档，可先阅读源码结构与 Cargo.toml 了解模块划分"
+    },
+    {
+      "full_name": "people-post/pp-bank",
+      "url": "https://github.com/people-post/pp-bank",
+      "summary": "可自托管的轻量银行账本",
+      "highlights": [
+        "可在节点旁自行运行的小型银行系统，支持 pp_credit 记账、签名收据与分期承诺",
+        "面向去中心化/自托管场景，适合研究账本、签名凭证与资金流水设计",
+        "概念清晰、体量小，便于作为学习金融账本与密码学签名的参考实现"
+      ],
+      "target_users": "对自托管金融系统、账本设计、密码学签名收据感兴趣的开发者与研究者",
+      "quick_start": "克隆仓库并阅读 README，按说明启动节点服务；重点查看 pp-ledger 与 pp_credit 相关模块，运行自带示例验证签名收据与记账流程"
+    }
+  ]
+}
