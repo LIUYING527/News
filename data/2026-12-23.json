@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-23",
+  "picks": [
+    {
+      "full_name": "DanielMazzaro/Banho-e-Tosa",
+      "url": "https://github.com/DanielMazzaro/Banho-e-Tosa",
+      "summary": "宠物洗护店管理系统",
+      "highlights": [
+        "功能完整：涵盖服务预约、套餐管理、服务历史记录和财务控制等宠物店核心业务流程",
+        "技术栈实用：基于 JavaScript 的 Web 管理系统，可直接部署使用，适合作为小型商户管理系统的参考模板",
+        "真实场景驱动：解决宠物美容店日常运营中的排班、客户管理和收支统计问题，具有实际落地价值"
+      ],
+      "target_users": "小型商户开发者、宠物服务行业从业者、需要参考 CRUD 管理系统实现的全栈学习者",
+      "quick_start": "克隆仓库后查看 README 了解依赖和启动方式，通常执行 npm install && npm start 即可在本地运行；若无详细文档，可先阅读项目目录结构定位入口文件"
+    },
+    {
+      "full_name": "DoctorXGR/pspkg-store",
+      "url": "https://github.com/DoctorXGR/pspkg-store",
+      "summary": "PS4/PS5 游戏商店与主机应用",
+      "highlights": [
+        "技术独特：包含原生 PS5 主机应用（PPSA99423），实现主机端链接解析、下载和自动更新，属于少见的游戏主机端开发项目",
+        "端到端方案：同时提供 Web 商店前端和主机原生应用，展示了跨平台（Web + 主机）的完整架构设计",
+        "C 语言实现：核心逻辑用 C 编写，对研究主机平台开发、嵌入式下载管理等场景有参考价值"
+      ],
+      "target_users": "游戏主机 homebrew 开发者、对 PS4/PS5 平台开发感兴趣的研究者、嵌入式 C 开发者",
+      "quick_start": "克隆仓库并阅读 README 了解构建依赖（C 工具链及主机 SDK 相关环境），Web 商店部分可直接部署到静态托管服务体验，主机应用需按文档说明的打包流程安装到 PS5"
+    }
+  ]
+}
