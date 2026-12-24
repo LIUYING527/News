@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-24",
+  "picks": [
+    {
+      "full_name": "Jrosecurity/NeighborScan",
+      "url": "https://github.com/Jrosecurity/NeighborScan",
+      "summary": "零依赖的IP邻域扫描器",
+      "highlights": [
+        "无需任何第三方依赖（纯 Python 标准库），开箱即用，适合在受限环境或临时跳板机上快速部署",
+        "专为 Bug Bounty 侦察设计：通过 IP 邻域/网段扫描发现 CDN 背后的源站 IP 和仅靠域名扫描发现不了的目标自有主机，弥补 DNS 枚举的盲区",
+        "支持双语（土耳其语/英语）输出，代码量小、易读易改，便于按需定制扫描逻辑与结果格式"
+      ],
+      "target_users": "安全研究员、Bug Bounty 赏金猎人、渗透测试工程师，以及需要做资产发现和源站溯源的红队人员",
+      "quick_start": "1) git clone https://github.com/Jrosecurity/NeighborScan && cd NeighborScan；2) 无需 pip install，直接 python3 neighborscan.py --help 查看参数；3) 用 python3 neighborscan.py -t <目标IP或网段> 跑一次扫描，观察输出中识别出的邻域主机与潜在源站 IP"
+    },
+    {
+      "full_name": "hectorqin/codexhost-agent-bridge",
+      "url": "https://github.com/hectorqin/codexhost-agent-bridge",
+      "summary": "云端Bot与CH会话的MCP桥接",
+      "highlights": [
+        "把 Dot、Muse 等云端 Bot 接入 CodexHost 会话消息流，通过统一 MCP 连接 AgentDock，解决多 Agent 之间消息互通和工具调用标准不统一的问题",
+        "同时支持 Webhook、Poll、SSE 和 Tailscale Funnel 四种接入方式，既能在内网低延迟推送，也能通过 Tailscale 安全暴露到公网，适配不同部署环境",
+        "作为 CodexHost v2 插件形态发布，JS 实现、集成成本低，适合作为自建 Agent 编排链路中的消息总线与工具网关"
+      ],
+      "target_users": "正在搭建多 Agent 协作系统的开发者、使用 CodexHost/AgentDock 的 AI 工程团队，以及需要把云端 Bot 接入本地会话的自动化爱好者",
+      "quick_start": "1) git clone https://github.com/hectorqin/codexhost-agent-bridge && cd codexhost-agent-bridge；2) 按 README 安装依赖（npm install）并在 CodexHost v2 中启用该插件；3) 配置 MCP 指向 AgentDock 地址，选择 Webhook 或 SSE 模式启动，用一条测试消息验证 Bot 能否收到 CH 会话消息并回传"
+    }
+  ]
+}
