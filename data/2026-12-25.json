@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-25",
+  "picks": [
+    {
+      "full_name": "abdu123111/dropfetch",
+      "url": "https://github.com/abdu123111/dropfetch",
+      "summary": "Windows媒体下载与本地剪辑工具",
+      "highlights": [
+        "集成 yt-dlp 与 FFmpeg，可直接下载网络视频并在本地完成裁剪、转码等常见剪辑操作，省去在多个工具间切换的麻烦",
+        "面向 Discord 场景优化导出，支持 Discord 友好的格式与体积限制，适合内容创作者快速产出可分享的片段",
+        "C# 桌面应用，Windows 原生体验好，安装即用，无需配置复杂的命令行环境"
+      ],
+      "target_users": "Windows 平台的内容创作者、社交媒体运营、需要频繁下载与剪辑短视频的开发者或普通用户",
+      "quick_start": "克隆仓库后按 README 安装 .NET 运行时与 FFmpeg（yt-dlp 可自动下载），运行程序，粘贴视频链接选择清晰度下载，再在剪辑面板中裁剪片段并选择 Discord 导出预设即可"
+    },
+    {
+      "full_name": "amoushyahia-beep/Amoushco",
+      "url": "https://github.com/amoushyahia-beep/Amoushco",
+      "summary": "单文件阿拉伯语虚拟化学实验室",
+      "highlights": [
+        "32 个交互式虚拟化学实验，支持阿拉伯语与英语双语，含实时模拟、图表与预测先行的教学流程",
+        "纯单文件 HTML5 实现，离线可用，无需服务器或依赖，且导出 SCORM 1.2 格式，可直接导入 Moodle 等主流学习平台",
+        "内置 100 分制挑战与昼夜双主题，兼具教学评估与课堂演示价值，对教育技术开发者是很好的参考实现"
+      ],
+      "target_users": "教育技术开发者、化学教师与在线课程设计者、需要离线教学工具的中东地区学校或机构",
+      "quick_start": "直接下载仓库中的 HTML 文件，用浏览器打开即可离线运行全部实验；如需接入 LMS，将导出的 SCORM 1.2 包上传到 Moodle 等平台即可"
+    }
+  ]
+}
