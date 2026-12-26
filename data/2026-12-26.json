@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-26",
+  "picks": [
+    {
+      "full_name": "AhmedvHashem/council",
+      "url": "https://github.com/AhmedvHashem/council",
+      "summary": "多AI代理实时辩论插件",
+      "highlights": [
+        "支持 Antigravity、Claude Code 和 Codex 三大主流 AI 编程工具，可作为插件直接接入现有工作流",
+        "通过 SSE 提供浏览器端实时辩论房间，3 个代理并行研究并互相辩论，适合做方案评审、技术选型对比等需要多视角论证的场景",
+        "TypeScript 实现，架构清晰，便于二次开发或扩展自定义代理角色与辩论规则"
+      ],
+      "target_users": "使用 Claude Code / Codex 等 AI 编程助手的开发者、需要多方案对比决策的技术负责人、对多代理协作系统感兴趣的 AI 工程师",
+      "quick_start": "克隆仓库后按 README 安装依赖（npm/pnpm install），配置好 Claude Code 或 Codex 的本地凭证，将插件注册到对应工具中，然后在浏览器打开本地 SSE 页面即可发起一次 3 代理辩论并实时观看"
+    },
+    {
+      "full_name": "Tsprnay/hollerboard",
+      "url": "https://github.com/Tsprnay/hollerboard",
+      "summary": "语音聊天按键音效板",
+      "highlights": [
+        "Rust 编写，性能开销极低，常驻后台几乎不占资源，适合长时间挂载在语音会议或游戏语音中",
+        "按下快捷键即可让语音频道内所有人听到预设音效，实现简单直接，解决远程团队语音沟通中缺乏即时反馈的痛点",
+        "项目轻量、依赖少，易于自行添加音效素材和自定义按键映射"
+      ],
+      "target_users": "远程办公/游戏开黑的团队用户、语音频道管理员、喜欢折腾桌面小工具的 Rust 开发者",
+      "quick_start": "克隆仓库后执行 cargo build --release 编译，将音效文件放入指定目录，运行二进制程序并按 README 配置虚拟音频设备与快捷键，即可在语音通话中按键触发音效"
+    }
+  ]
+}
