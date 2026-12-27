@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-27",
+  "picks": [
+    {
+      "full_name": "jenciso22/playwright-api-testing-framework",
+      "url": "https://github.com/jenciso22/playwright-api-testing-framework",
+      "summary": "Playwright+TS API测试框架",
+      "highlights": [
+        "技术栈完整且现代：Playwright + TypeScript + Zod 契约校验 + Faker 数据工厂，覆盖了 API 自动化测试的关键环节",
+        "内置 auto-cleanup fixtures 与 GitHub Actions CI，可直接作为团队 API 测试脚手架复用，省去从零搭建的时间",
+        "类型化 API client 设计，配合 Zod 运行时校验，能同时获得编译期和运行期的接口契约保障"
+      ],
+      "target_users": "后端/测试开发工程师、需要为微服务或 REST API 建立自动化回归体系的团队、想学习现代测试框架设计的开发者",
+      "quick_start": "git clone 仓库 → npm install → 查看 examples 目录下的测试用例 → npx playwright test 运行示例；再按 README 替换 baseURL 与 Zod schema 即可接入自己的 API"
+    },
+    {
+      "full_name": "sedegah/Oblique",
+      "url": "https://github.com/sedegah/Oblique",
+      "summary": "本地一键修复模糊暗光照片",
+      "highlights": [
+        "完全本地运行，照片不上传云端，隐私友好，适合处理个人或敏感影像",
+        "Python 实现，一键式操作，无需调参即可对模糊、暗光、日常照片做清晰化增强，使用门槛极低",
+        "可作为图像增强/超分的轻量参考实现，便于二次集成到桌面工具或批处理脚本中"
+      ],
+      "target_users": "普通用户（想快速修复老照片/暗光照片）、Python 开发者、需要本地图像增强能力的桌面应用作者",
+      "quick_start": "git clone 仓库 → 创建虚拟环境并 pip install -r requirements.txt → 按 README 运行入口脚本并传入一张测试图片 → 查看输出目录中的增强结果"
+    }
+  ]
+}
