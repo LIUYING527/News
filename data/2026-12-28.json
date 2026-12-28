@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-28",
+  "picks": [
+    {
+      "full_name": "yanstd888/bloodwall",
+      "url": "https://github.com/yanstd888/bloodwall",
+      "summary": "为编码Agent与模型间加安全防火墙",
+      "highlights": [
+        "在本地拦截编码 Agent 与 LLM 之间的流量，提供密钥脱敏（secret redaction）、提示注入隔离（injection quarantine）和成本保护（cost guard），直击 AI 编程工具在企业环境中的安全痛点",
+        "单二进制本地运行、无遥测（no telemetry），数据不出本机，适合对数据合规敏感的开发团队",
+        "面向当前最热的 coding agent 场景，能同时解决凭证泄露、注入攻击和 API 费用失控三类实际问题"
+      ],
+      "target_users": "使用 Claude Code、Cursor、Codex 等 AI 编码工具的开发者，以及关注 AI 工具链安全与成本控制的企业平台/安全团队",
+      "quick_start": "克隆仓库后按 README 编译或下载 Blood 单二进制文件，在本地启动并将编码 Agent 的模型 API 地址指向该本地代理端口，配置密钥脱敏规则与成本阈值，即可在 Agent 调用模型时实时生效，无需改动 Agent 本身"
+    },
+    {
+      "full_name": "AlternativeLua/kinwire",
+      "url": "https://github.com/AlternativeLua/kinwire",
+      "summary": "跨机器加密连接编码Agent",
+      "highlights": [
+        "用 Rust 实现，为分布在不同电脑和不同账号上的 coding agent 建立私有加密通信通道，解决多机协作时的身份与传输安全问题",
+        "填补了当前 Agent 生态中“跨设备、跨账号协同”这一空白场景，属于较新颖的技术方向",
+        "Rust 语言带来高性能与内存安全，适合作为多 Agent 编排的基础设施组件"
+      ],
+      "target_users": "需要在多台机器或多个账号间协同运行 AI 编码 Agent 的开发者、Agent 框架作者，以及研究多 Agent 通信与安全的研究人员",
+      "quick_start": "克隆仓库后使用 cargo build 编译，在两台机器上分别启动 kinwire 的端点进程并完成密钥配对，然后让各自的 coding agent 通过本地端口接入该加密通道即可体验跨机通信"
+    }
+  ]
+}
