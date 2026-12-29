@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-29",
+  "picks": [
+    {
+      "full_name": "ezchr/Aureola",
+      "url": "https://github.com/ezchr/Aureola",
+      "summary": "音乐反应式桌面边缘灯光",
+      "highlights": [
+        "兼容 Spotify、YouTube Music 等大多数音乐应用，无需特定播放器集成即可实现音乐反应式灯光效果",
+        "集成动态歌词显示、桌面播放器和实时背景，将灯光、歌词与音乐播放整合为统一的桌面体验",
+        "使用 C# 开发，面向 Windows 平台，适合作为桌面美化与音频可视化结合的实用工具"
+      ],
+      "target_users": "Windows 桌面美化爱好者、音乐播放重度用户、对音频可视化与桌面氛围灯感兴趣的开发者",
+      "quick_start": "从 GitHub 仓库下载最新 Release 安装包并运行，启动 Spotify 或 YouTube Music 播放音乐，在应用中开启边缘灯光与歌词显示即可体验"
+    },
+    {
+      "full_name": "amurlaniakea/maurer-rose-lab-2",
+      "url": "https://github.com/amurlaniakea/maurer-rose-lab-2",
+      "summary": "零依赖 Maurer 玫瑰可视化实验室",
+      "highlights": [
+        "纯 Canvas 2D 实现 361 点多边形网络渲染 Maurer 玫瑰曲线，零外部依赖，便于学习和二次开发",
+        "支持西班牙语、法语、英语三语界面，内置原生 Node 测试，工程规范度较高",
+        "采用 AGPL-3.0-or-later 开源协议，适合作为数学可视化与前端图形编程的教学参考项目"
+      ],
+      "target_users": "前端图形编程学习者、数学可视化爱好者、需要轻量级 Canvas 绘图参考实现的开发者",
+      "quick_start": "克隆仓库后在本地打开 HTML 文件即可在浏览器中查看交互式 Maurer 玫瑰可视化，无需安装任何依赖"
+    }
+  ]
+}
