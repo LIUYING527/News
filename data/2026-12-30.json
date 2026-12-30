@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-30",
+  "picks": [
+    {
+      "full_name": "mitsuhiko/pi-3d-printing",
+      "url": "https://github.com/mitsuhiko/pi-3d-printing",
+      "summary": "Pi上参数化3D建模与打印工具",
+      "highlights": [
+        "由知名开发者 Armin Ronacher（Flask 作者）维护，代码质量和工程实践有保障",
+        "将 OpenSCAD 参数化建模与实时 3D 预览、滑块交互结合，降低 3D 打印建模门槛",
+        "直接集成 Bambu Studio 切片流程，打通从建模到打印的完整链路，TypeScript 实现便于二次开发"
+      ],
+      "target_users": "3D 打印爱好者、Bambu Lab 打印机用户、希望用代码/参数化方式做建模的开发者",
+      "quick_start": "克隆仓库后按 README 安装依赖（Node/TypeScript 环境），在 macOS 上运行应用，打开内置示例模型，拖动参数滑块实时查看 3D 预览，再一键调用 Bambu Studio 切片导出打印文件。"
+    },
+    {
+      "full_name": "ArtificialZeng/KineTape",
+      "url": "https://github.com/ArtificialZeng/KineTape",
+      "summary": "机器人交互的精确反事实推演工具",
+      "highlights": [
+        "用 Rust + MuJoCo + WebAssembly 实现精确的 counterfactual rollout（反事实推演），技术栈组合新颖",
+        "面向机器人交互场景，可用于策略评估、仿真对比与安全验证，填补了轻量级 Web 端机器人仿真工具的空白",
+        "4,016 字节的紧凑 dispatch table 设计体现了对性能与部署体积的极致优化，适合嵌入浏览器端演示"
+      ],
+      "target_users": "机器人/强化学习研究者、具身智能开发者、需要做仿真对比实验的工程师",
+      "quick_start": "克隆仓库并用 cargo 构建 Rust 部分（或直接使用预编译的 WASM），在浏览器中打开示例页面加载 64-cart 场景，运行 rollout 并对比不同策略的反事实结果。"
+    }
+  ]
+}
