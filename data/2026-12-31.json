@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-31",
+  "picks": [
+    {
+      "full_name": "imribiy/scewin-linux",
+      "url": "https://github.com/imribiy/scewin-linux",
+      "summary": "Linux 原生 UEFI/BIOS 固件 NVRAM 编辑器",
+      "highlights": [
+        "用 Rust 实现 clean-room 的 SCEWIN 替代方案，无需任何 AMI 专有文件，规避了厂商工具的分发与法律风险",
+        "直接操作 UEFI/BIOS NVRAM 变量，可在 Linux 下完成固件设置读取与修改，填补了 Linux 侧固件配置工具链的空白",
+        "对系统固件/引导层开发者而言，是研究 UEFI 变量、做自动化固件配置管理的实用底层工具"
+      ],
+      "target_users": "Linux 系统工程师、固件/BIOS 开发者、UEFI 安全研究人员、需要批量管理服务器固件配置的运维",
+      "quick_start": "克隆仓库后按 README 安装 Rust 工具链，执行 cargo build --release 编译；在具备 UEFI 环境的机器上用 sudo 运行二进制，先以只读模式列出 NVRAM 变量确认兼容性，再尝试导出/修改配置"
+    },
+    {
+      "full_name": "jozralabs/maester-extensions",
+      "url": "https://github.com/jozralabs/maester-extensions",
+      "summary": "Maester Pro 的开源扩展集，管理 M365 租户",
+      "highlights": [
+        "面向 Microsoft 365 租户管理者的桌面应用扩展，TypeScript 编写，扩展机制清晰，便于开发者按需定制检查规则",
+        "把 M365 安全基线/合规检查能力开放为扩展生态，企业可自行编写私有检测项，避免完全依赖厂商闭源规则",
+        "适合把租户审计、配置漂移检测等重复运维工作自动化，直接服务日常 M365 管理工作流"
+      ],
+      "target_users": "Microsoft 365 管理员、企业 IT 安全合规人员、做 M365 自动化运维的开发者",
+      "quick_start": "克隆仓库，按 README 用 npm/pnpm 安装依赖并构建；将编译产物放入 Maester Pro 桌面应用的扩展目录，重启应用后在扩展面板中启用并运行一次租户检查"
+    }
+  ]
+}
