@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "picks": [
+    {
+      "full_name": "ikigai-rs/ikigai-agent",
+      "url": "https://github.com/ikigai-rs/ikigai-agent",
+      "summary": "WASM沙箱内最小权限AI代理",
+      "highlights": [
+        "用Rust实现，代理以WebAssembly guest身份运行，天然具备跨平台与隔离能力",
+        "采用capability-based权限模型，代理只能访问任务显式授予的资源，契合当前AI Agent安全沙箱的技术趋势",
+        "对构建可信、可审计的自动化代理有直接参考价值，适合作为Agent运行时安全设计的样例"
+      ],
+      "target_users": "AI Agent框架开发者、关注沙箱与最小权限安全模型的系统工程师、Rust/WASM技术栈研究者",
+      "quick_start": "克隆仓库后按README执行cargo build，运行内置示例代理，观察其仅能访问被授予的capability；可修改示例中的权限声明，对比行为差异。"
+    },
+    {
+      "full_name": "Derartu3546/BizFlow-Business-Management-System",
+      "url": "https://github.com/Derartu3546/BizFlow-Business-Management-System",
+      "summary": "浏览器端小型商户POS库存系统",
+      "highlights": [
+        "TypeScript全栈实现，覆盖收银、商品库存、采购、客户供应商、费用与经营汇总，功能闭环完整",
+        "支持多商户（multi-business）数据隔离，适合作为SaaS化POS/进销存产品的起点",
+        "纯浏览器运行，部署成本低，可直接作为中小商家数字化工具的参考实现或二次开发底座"
+      ],
+      "target_users": "中小商户信息化开发者、需要快速搭建进销存/POS原型的全栈工程师、SaaS创业团队",
+      "quick_start": "克隆仓库，按README安装依赖（npm/pnpm install）并启动开发服务器，浏览器打开本地地址，用示例数据体验收银与库存流程。"
+    }
+  ]
+}
