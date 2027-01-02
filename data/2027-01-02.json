@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "picks": [
+    {
+      "full_name": "PestoPost/claude-marketing-skills",
+      "url": "https://github.com/PestoPost/claude-marketing-skills",
+      "summary": "Claude社媒营销技能包",
+      "highlights": [
+        "提供审计、报告、去AI味、钩子写作、内容复用、主页优化和内容规划等一整套可直接复用的 Claude 技能（Skills），属于当前 AI Agent 生态中少见的、聚焦营销垂直场景的提示词工程资产",
+        "以 Python 项目形式组织，技能可被 Claude 或其他支持 Skills 机制的 Agent 直接加载调用，对需要把 LLM 接入内容运营工作流的开发者有直接参考价值",
+        "免费开源且与同作者的 PestoPost/mcp（社媒发帖 MCP 服务）形成配套，可以组合出“内容生成 → 审核 → 排期发布”的完整自动化链路"
+      ],
+      "target_users": "做 AI Agent 应用的开发者、内容运营/增长团队成员、想用 Claude 搭建营销自动化工作流的人",
+      "quick_start": "git clone 仓库后查看 skills 目录下的技能定义文件，按 README 说明将对应 skill 放入 Claude 的技能加载路径（或直接在 Claude Code / Claude Desktop 中引用），随后用一条“帮我审计这个账号主页”之类的指令即可触发体验"
+    },
+    {
+      "full_name": "DankOMaster/PriceWatch",
+      "url": "https://github.com/DankOMaster/PriceWatch",
+      "summary": "开源跨平台比价追踪工具",
+      "highlights": [
+        "定位为“诚实、开源”的价格追踪与跨零售商比价平台，填补了商业比价工具普遍存在数据不透明、隐藏推广链接的痛点",
+        "JavaScript 技术栈，涵盖价格抓取、历史曲线记录与跨商家对比，是学习爬虫调度、数据存储与前端可视化完整链路的实用样本",
+        "面向日常购物决策的真实刚需场景，容易二次开发成自托管的价格监控服务（如接入通知推送、自定义关注清单）"
+      ],
+      "target_users": "想自建价格监控/比价服务的个人开发者、对电商数据抓取与可视化感兴趣的工程师、注重隐私的开源工具使用者",
+      "quick_start": "克隆仓库后按 README 安装 Node.js 依赖（npm install），配置要追踪的商品/零售商信息，运行启动脚本打开本地页面即可添加商品并查看价格对比"
+    }
+  ]
+}
